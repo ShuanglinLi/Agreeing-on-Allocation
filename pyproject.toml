@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agreeing-on-allocation"
+version = "0.1.0"
+description = "Shared-prefix selective adaptation for frozen speech codecs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6"]
+
+[project.urls]
+Paper = "https://openreview.net/forum?id=Ox5olvrFJe"
+
+[tool.setuptools]
+packages = ["aoa"]

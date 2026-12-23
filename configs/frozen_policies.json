@@ -1,0 +1,67 @@
+{
+  "dac": {
+    "max_stages": 8,
+    "rates": {
+      "2": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.016731619834899902,
+        "normalized_threshold": 0.2
+      },
+      "4": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.005186140537261963,
+        "normalized_threshold": 1
+      },
+      "6": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.004470109939575195,
+        "normalized_threshold": 0.5
+      }
+    }
+  },
+  "speechtokenizer": {
+    "max_stages": 8,
+    "rates": {
+      "2": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.022073864936828613,
+        "normalized_threshold": 0.3
+      },
+      "4": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.009926795959472656,
+        "normalized_threshold": 0.05
+      },
+      "6": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.005924820899963379,
+        "normalized_threshold": 0.75
+      }
+    }
+  },
+  "phoenix": {
+    "max_stages": 6,
+    "rates": {
+      "2": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.009051978588104248,
+        "normalized_threshold": 1
+      },
+      "3": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.009931445121765137,
+        "normalized_threshold": 1
+      },
+      "4": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.008336424827575684,
+        "normalized_threshold": 1.5
+      },
+      "5": {
+        "endpoint_fallback": false,
+        "input_reference_mel_scale": 0.006388247013092041,
+        "normalized_threshold": 0.2
+      }
+    }
+  }
+}
